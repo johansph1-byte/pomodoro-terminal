@@ -77,7 +77,7 @@ function drawFrame($phase, $elapsed, $total, $session, $done, $paused) {
     Write-Host ""
     Write-Host "  ${BO}${C}[~]  POMODORO TERMINAL${R}"
     Write-Host $sep
-    Write-Host "  Sesion #${session}   |  Hoy: ${G}${BO}${done}${R} completadas${pauseTag}"
+    Write-Host "  Sesión #${session}   |  Hoy: ${G}${BO}${done}${R} completadas${pauseTag}"
     Write-Host ""
     Write-Host "  ${col}${BO}${ico}  ${lbl}${R}"
     Write-Host ""
@@ -144,6 +144,6 @@ while ($true) {
 
 [Console]::Clear()
 Write-Host ""
-Write-Host "  ${C}[~]  Hasta luego!${R}"
+Write-Host "  ${C}[~]  ¡Hasta luego!${R}"
 Write-Host "  Completaste ${G}${BO}${doneToday}${R} sesiones hoy. Buen trabajo."
 Write-Host ""
